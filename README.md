@@ -14,7 +14,7 @@ I focus on **Data Engineering, Data Science, Data Analytics and sometimes Softwa
 - **Development Frameworks:** Python - Django, Flask, FastAPI | Javascript - NodeJS, Express, React| .NET
 
 ### 💬 Let's Connect!
-- ✉️ [aniket_kj@outlook.com](mailto:aniket_kj@outlook.com)
+- ✉️ [aniketkj@protonmail.com](mailto:aniketkj@protonmail.com)
 - 💼 [LinkedIn](https://linkedin.com/in/aniketjha2001)
 - 🐙 [GitHub](https://github.com/Aniket302)
 
